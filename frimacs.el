@@ -69,11 +69,11 @@
 
 ;; Automatically put .input, .spad and .boot files into the correct major mode.
 ;;;###autoload
-(add-to-list 'auto-mode-alist '("\\.input" . frimacs-input-mode))
+(add-to-list 'auto-mode-alist '("\\.input\\'" . frimacs-input-mode))
 ;;;###autoload
-(add-to-list 'auto-mode-alist '("\\.spad" . frimacs-spad-mode))
+(add-to-list 'auto-mode-alist '("\\.spad\\'" . frimacs-spad-mode))
 ;;;###autoload
-(add-to-list 'auto-mode-alist '("\\.boot" . frimacs-boot-mode))
+(add-to-list 'auto-mode-alist '("\\.boot\\'" . frimacs-boot-mode))
 
 ;; Acknowledge we're loaded
 (provide 'frimacs)
